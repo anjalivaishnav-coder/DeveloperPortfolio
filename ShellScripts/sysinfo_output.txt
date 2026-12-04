@@ -1,0 +1,16 @@
+==============================================
+ Name: Anjali Sharma | Roll No: 2601730237 | Date: Fri Dec  4 17:46:17 UTC 2026
+==============================================
+
+CPU Model : 11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz
+CPU Cores : 8
+
+Memory:
+  Total: 3.5Gi   Used: 421Mi
+
+Top 3 processes by CPU usage:
+  /usr/lib/systemd/systemd-resolved  (CPU: 0.0%)
+  /usr/sbin/rsyslogd  (CPU: 0.0%)
+  /usr/libexec/wsl-pro-service  (CPU: 0.0%)
+
+Report generated successfully.
